@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>BHADBOI® LUXURY — Elevate Your Lifestyle</title>
+<meta name="description" content="Premium men's fashion, bold style and modern luxury.">
+<style>
+:root{--bg:#080808;--panel:#151515;--line:#292929;--lime:#c6ff35;--muted:#aaa;--white:#f5f5f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080808;border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-size:clamp(19px,3vw,27px);font-weight:900;letter-spacing:2px}.brand span{color:var(--lime)}
+nav{display:flex;gap:24px;font-size:13px;text-transform:uppercase;letter-spacing:1px}nav a:hover{color:var(--lime)}
+.hero{padding:76px 0 64px;text-align:center;background:radial-gradient(ellipse at center,#202020,#080808 68%)}
+.eyebrow{color:var(--lime);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+.hero h1{font-size:clamp(34px,6vw,64px);line-height:1.05;margin:15px auto;max-width:850px}
+.hero p{color:#c6c6c6;max-width:650px;margin:0 auto 25px;line-height:1.7}
+.btn{display:inline-block;background:var(--lime);color:#080808;padding:14px 24px;font-weight:900;text-transform:uppercase}
+section{padding:54px 0}.section-head{text-align:center;margin-bottom:28px}.section-head h2{font-size:clamp(26px,4vw,38px);margin:9px 0}.section-head p{color:var(--muted)}
+.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:24px 0 30px}
+.filter{border:1px solid #444;background:#111;color:#eee;padding:10px 17px;border-radius:30px;cursor:pointer}
+.filter.active,.filter:hover{background:var(--lime);border-color:var(--lime);color:#080808}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.product{background:var(--panel);border:1px solid var(--line);overflow:hidden}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#222}.photos img{width:100%;height:230px;object-fit:contain;background:#f4f4f4;display:block}.photos img:only-child{grid-column:1/-1}
+.details{padding:18px}.category{font-size:11px;color:var(--lime);font-weight:900;letter-spacing:2px;text-transform:uppercase}
+.details h3{font-size:19px;margin:9px 0}.price{font-size:20px;font-weight:900;margin:10px 0}
+.details p{color:var(--muted);font-size:14px;line-height:1.6;min-height:42px}.sizes{font-size:12px;color:#ddd;margin:12px 0}
+.buy{display:block;text-align:center;background:var(--lime);color:#080808;padding:13px;font-weight:900;margin-top:14px}
+.about-box,.contact-box{background:var(--panel);border:1px solid var(--line);padding:28px;text-align:center}
+.about-box p,.contact-box p{color:var(--muted);line-height:1.8;max-width:720px;margin:12px auto}
+.contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:20px}.contact-links a{border:1px solid #444;padding:12px 16px}
+.contact-links a:hover{border-color:var(--lime);color:var(--lime)}
+footer{border-top:1px solid var(--line);padding:24px 0;color:#888;text-align:center;font-size:13px}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.photos img{height:190px}}
+@media(max-width:520px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}.nav nav{width:100%;justify-content:space-between;gap:10px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.details{padding:13px}.details h3{font-size:16px}.details p{font-size:12px}.photos img{height:150px}.hero{padding:58px 0 48px}}
+</style></head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">BHADBOI<span>®</span> LUXURY</a><nav><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="eyebrow">Elevate your lifestyle</div><h1>Bold Style.<br>Modern Luxury.</h1><p>Premium men’s fashion for those who move with confidence. Discover the BHADBOI® LUXURY collection.</p><a class="btn" href="#shop">Shop the collection</a></div></section>
+<section id="shop"><div class="wrap"><div class="section-head"><div class="eyebrow">The collection</div><h2>Shop BHADBOI® LUXURY</h2><p>Choose your style and order directly through WhatsApp.</p></div>
+<div class="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="tees">T-shirts</button><button class="filter" data-filter="vests">Vests</button><button class="filter" data-filter="caps">Caps</button><button class="filter" data-filter="accessories">Accessories</button></div>
+<div class="grid" id="products">
+<article class="product" data-category="vests"><div class="photos"><img src="red_flame_vest.png" alt="Red Harmless flame vest"><img src="black_flame_vest.png" alt="Black Harmless flame vest"></div><div class="details"><div class="category">Vests</div><h3>Harmless Flame Vest</h3><div class="price">₦20,000</div><p>Sleeveless flame design, available in red and black.</p><div class="sizes">Sizes: L, XL and XXL.</div><a class="buy" href="https://wa.me/2349067503273?text=Hello%20BHADBOI%20LUXURY%2C%20I%20want%20to%20order%20the%20Harmless%20Flame%20Vest%20(N20%2C000).">Order now</a></div></article>
+<article class="product" data-category="tees"><div class="photos"><img src="skull_tee_back.png" alt="Graphic tee"></div><div class="details"><div class="category">T-shirts</div><h3>Graphic T-shirt</h3><div class="price">₦20,000</div><p>Bold graphic tee with a distinctive BHADBOI look.</p><div class="sizes">Sizes: L, XL and XXL.</div><a class="buy" href="https://wa.me/2349067503273?text=Hello%20BHADBOI%20LUXURY%2C%20I%20want%20the%20Graphic%20T-shirt%20(N20%2C000).">Order now</a></div></article>
+<article class="product" data-category="tees"><div class="photos"><img src="stay_wacko_white_front.png" alt="Stay Wacko white tee front"><img src="stay_wacko_white_back.png" alt="Stay Wacko white tee back"></div><div class="details"><div class="category">T-shirts</div><h3>Stay Wacko Tee — White</h3><div class="price">₦30,000</div><p>White tee with bold purple Stay Wacko artwork.</p><div class="sizes">Sizes: L, XL and XXL.</div><a class="buy" href="https://wa.me/2349067503273?text=Hello%20BHADBOI%20LUXURY%2C%20I%20want%20the%20Stay%20Wacko%20White%20Tee%20(N30%2C000).">Order now</a></div></article>
+<article class="product" data-category="tees"><div class="photos"><img src="stay_wacko_black_front.png" alt="Stay Wacko black tee front"><img src="stay_wacko_black_back.png" alt="Stay Wacko black tee back"></div><div class="details"><div class="category">T-shirts</div><h3>Stay Wacko Tee — Black</h3><div class="price">₦30,000</div><p>Black tee with purple Stay Wacko artwork.</p><div class="sizes">Sizes: L, XL and XXL.</div><a class="buy" href="https://wa.me/2349067503273?text=Hello%20BHADBOI%20LUXURY%2C%20I%20want%20the%20Stay%20Wacko%20Black%20Tee%20(N30%2C000).">Order now</a></div></article>
+<article class="product" data-category="tees"><div class="photos"><img src="skull_tee_back.png" alt="Crop tee graphic"></div><div class="details"><div class="category">T-shirts</div><h3>Crop Tees</h3><div class="price">₦25,000</div><p>Statement graphic crop tee.</p><div class="sizes">Sizes: L, XL and XXL.</div><a class="buy" href="https://wa.me/2349067503273?text=Hello%20BHADBOI%20LUXURY%2C%20I%20want%20Crop%20Tees%20(N25%2C000).">Order now</a></div></article>
+<article class="product" data-category="caps"><div class="photos"><img src="mesh_cap_front.png" alt="Mesh face cap front"><img src="mesh_cap_back.png" alt="Mesh face cap back"></div><div class="details"><div class="category">Caps</div><h3>Face Cap</h3><div class="price">₦15,000</div><p>BHADBOI branded mesh face cap.</p><a class="buy" href="https://wa.me/2349067503273?text=Hello%20BHADBOI%20LUXURY%2C%20I%20want%20the%20Face%20Cap%20(N15%2C000).">Order now</a></div></article>
+<article class="product" data-category="caps"><div class="photos"><img src="yellow_visor_front.png" alt="Yellow half cap front"><img src="yellow_visor_side.png" alt="Yellow half cap side"></div><div class="details"><div class="category">Caps</div><h3>Yellow Half Cap</h3><div class="price">₦12,000</div><p>Yellow BHADBOI branded visor.</p><a class="buy" href="https://wa.me/2349067503273?text=Hello%20BHADBOI%20LUXURY%2C%20I%20want%20the%20Yellow%20Half%20Cap%20(N12%2C000).">Order now</a></div></article>
+<article class="product" data-category="caps"><div class="photos"><img src="blue_visor_front.png" alt="Blue half cap front"><img src="blue_visor_side.png" alt="Blue half cap side"></div><div class="details"><div class="category">Caps</div><h3>Blue Half Cap</h3><div class="price">₦12,000</div><p>Blue BHADBOI branded visor.</p><a class="buy" href="https://wa.me/2349067503273?text=Hello%20BHADBOI%20LUXURY%2C%20I%20want%20the%20Blue%20Half%20Cap%20(N12%2C000).">Order now</a></div></article>
+<article class="product" data-category="caps"><div class="photos"><img src="black_visor_front.png" alt="Black half cap front"><img src="black_visor_side.png" alt="Black half cap side"></div><div class="details"><div class="category">Caps</div><h3>Black Half Cap</h3><div class="price">₦12,000</div><p>Black BHADBOI branded visor.</p><a class="buy" href="https://wa.me/2349067503273?text=Hello%20BHADBOI%20LUXURY%2C%20I%20want%20the%20Black%20Half%20Cap%20(N12%2C000).">Order now</a></div></article>
+<article class="product" data-category="accessories"><div class="photos"><img src="socks_pair.png" alt="BHADBOI socks"></div><div class="details"><div class="category">Accessories</div><h3>BHADBOI Socks</h3><div class="price">₦10,000</div><p>Branded socks to complete your look.</p><a class="buy" href="https://wa.me/2349067503273?text=Hello%20BHADBOI%20LUXURY%2C%20I%20want%20BHADBOI%20Socks%20(N10%2C000).">Order now</a></div></article>
+</div></div></section>
+<section id="about"><div class="wrap about-box"><div class="eyebrow">Our brand</div><h2>BHADBOI® LUXURY</h2><p><strong>Elevate Your Lifestyle.</strong></p><p>We specialize in premium men’s fashion, bold style and modern luxury. BHADBOI® LUXURY brings statement pieces and everyday essentials together.</p></div></section>
+<section id="contact"><div class="wrap contact-box"><div class="eyebrow">Get in touch</div><h2>Contact BHADBOI® LUXURY</h2><p>Ready to order or ask a question? Message us on WhatsApp or follow us on TikTok.</p><div class="contact-links"><a href="https://wa.me/2349067503273">WhatsApp: +234 906 750 3273</a><a href="https://www.tiktok.com/@bhadboi_luxury" target="_blank" rel="noopener">TikTok: @bhadboi_luxury</a></div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> BHADBOI® LUXURY. Elevate Your Lifestyle.</div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const buttons=document.querySelectorAll('.filter'),items=document.querySelectorAll('.product');
+buttons.forEach(button=>button.addEventListener('click',()=>{buttons.forEach(b=>b.classList.remove('active'));button.classList.add('active');const selected=button.dataset.filter;items.forEach(item=>item.hidden=selected!=='all'&&item.dataset.category!==selected)}));
+</script>
+</body></html>
